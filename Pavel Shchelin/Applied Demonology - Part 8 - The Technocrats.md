@@ -1,4 +1,4 @@
-# Applied Demonology — The Technocrats
+# Applied Demonology Part 8 — The Technocrats
 
 This is the eighth episode in the twelve-part series "Powers & Principalities / Applied Demonology", a conversation between the host Pavel Shchelin, a Russian Orthodox commentator, and Jay Dyer, an American Orthodox writer and debater. They treat modern power as a set of rival "tribes" or "demon tribes" and now turn to the technocrats: the people who claim to govern by calculation rather than by politics. The central thesis is that technocracy is not a neutral administrative technique but a religious and metaphysical project, defined by the claim that "man is the problem" and that salvation lies in replacing human judgement with machines. Everything else in the episode, from the 1920s Fabians to transhumanism, Silicon Valley and the Dune novels, is presented as variations on that single promise and that single error.
 

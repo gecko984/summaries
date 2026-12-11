@@ -1,4 +1,4 @@
-# Applied Demonology — Neocons
+# Applied Demonology Part 11 — Neocons
 
 This is episode 11 of the twelve-part series "Powers & Principalities / Applied Demonology", a conversation between the host Pavel Shchelin, a Russian Orthodox commentator, and Jay Dyer, an American Orthodox writer and debater. Picking up from the previous episode on Zionism, the two turn to neoconservatism, which they present not as a conventional political faction but as the modern American vehicle of the same perennial spiritual current they have been calling Gnosticism, Manichaeism or spiritual racism. Their central claim is that neoconservatism is Leo Strauss's philosophy of the "noble lie" fused with a Trotskyist doctrine of permanent revolution, installed in a semi-private network of foreign policy committees, and expressed above all as creative destruction abroad. The episode is shorter and more thesis-driven than its predecessor: the historical detail is sketched, and the argument is carried mostly by analogy and by the metaphysical contrast between Orthodox and Manichaean views of war and death.
 

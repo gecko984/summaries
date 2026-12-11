@@ -1,4 +1,4 @@
-# Applied Demonology — White Masons
+# Applied Demonology Part 5 — White Masons
 
 This is the fifth episode in the twelve-part series "Powers & Principalities / Applied Demonology", a conversation between the host Pavel Shchelin, a Russian Orthodox commentator, and Jay Dyer, an American Orthodox writer and debater. It opens the second, "applied" half of the series, in which the theoretical model built in the first four episodes is tested against historical cases, starting with America. The central thesis is that America was conceived by a particular esoteric current — the "white masons" of Francis Bacon's circle — as a laboratory for a new Atlantis: a society governed from behind the scenes by a hidden elite, founded on reason, experiment and a non-specific "Great Architect", and understood as a temple that is never finished. Shchelin and Dyer argue that this project is a rival religion rather than a secular politics, and that its internal contradictions (above all the blank-slate anthropology it inherits from Locke) explain both its revolutionary dynamism and its inability to defend itself against more consistent movements of the left.
 

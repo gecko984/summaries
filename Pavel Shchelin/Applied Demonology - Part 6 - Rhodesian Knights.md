@@ -1,4 +1,4 @@
-# Applied Demonology — Rhodesian Knights
+# Applied Demonology Part 6 — Rhodesian Knights
 
 This is episode six of Pavel Shchelin and Jay Dyer's twelve-part conversation on power, which they treat as applied demonology. Shchelin, a Russian Orthodox commentator based in Britain, does most of the framing; Dyer, an American Orthodox writer, supplies historical detail and qualifications. The episode opens by recapping their earlier claim that neutrality is impossible and that America is an empty vessel rather than a people, then names the first of two "tribes" competing for that vessel: the Atlanticists, whom Shchelin calls "Rhodesian Knights". The central thesis is that the British Empire was never a secular commercial project but a priestly one, driven by a belief in a spiritual mandate to rule, and that its habits of secret-society governance, flow control and world federation survive in today's foreign-policy establishments.
 

@@ -1,4 +1,4 @@
-# Applied Demonology — Locals
+# Applied Demonology Part 12 — Locals
 
 This is the final episode of the first season of "Powers & Principalities / Applied Demonology", a conversation between the host Pavel Shchelin, a Russian Orthodox commentator, and Jay Dyer, an American Orthodox writer and debater. The subject is the American "locals": the people who live in a place, whom Shchelin distinguishes sharply from a nation, and who have repeatedly failed to become a political voice of their own. The episode moves from the history of American third parties to the claim that such movements fail because they accept the terms of the American founding, and that any real alternative must be theological before it is political. Shchelin calls it a return to the beginning of the series: after eleven episodes dismantling the idea that America is a self-evident thing, the two men ask what would be left if the "locals" ever took that question seriously.
 

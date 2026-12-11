@@ -1,4 +1,4 @@
-# Applied Demonology — The Fabians
+# Applied Demonology Part 7 — The Fabians
 
 This seventh episode of the twelve-part series "Powers & Principalities / Applied Demonology" is a conversation between the host, Pavel Shchelin, a Russian Orthodox commentator, and Jay Dyer, an American Orthodox writer and debater. They present the Fabian Society as the "second tribe" or second "big hand" of modernity, distinct from the Anglo-imperial current examined previously. Their central thesis is that Fabian socialism is not primarily an economic programme but a spiritual and anthropological one: a project to shatter human nature and "remold" it into a universal managed order, pursued gradually through institutions, education, law and culture rather than by revolution. Shchelin frames it as a feminised religion of care that treats ordinary people as children incapable of moral responsibility, while Dyer supplies the narrative of infiltration and influence.
 

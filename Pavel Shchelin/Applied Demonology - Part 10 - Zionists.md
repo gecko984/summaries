@@ -1,4 +1,4 @@
-# Applied Demonology — Zionists
+# Applied Demonology Part 10 — Zionists
 
 This is episode ten of Pavel Shchelin and Jay Dyer's twelve-part series "Powers & Principalities / Applied Demonology". Shchelin, a Russian Orthodox commentator based in Britain, hosts; Dyer is an American Orthodox writer and debater. The two-part conversation, of which this is the first instalment, sets out to move past the headline debate about Zionism and to present it as the surface expression of a much older spiritual phenomenon. Their central thesis is that Zionism is not a discrete political ideology but the most visible contemporary form of Gnostic dualism, a lineage they trace from Marcion and Mani through Kabbalah, Sabbatai Zvi and Jacob Frank to Herzl, political Zionism and American dispensationalism. They argue that this lineage produces a "chosen" elite that believes itself incapable of evil and therefore exempt from moral law.
 

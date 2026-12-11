@@ -1,4 +1,4 @@
-# Applied Demonology — Vatican
+# Applied Demonology Part 9 — Vatican
 
 The host is Pavel Shchelin, a Russian Orthodox commentator, and the guest is Jay Dyer, an American Orthodox writer and debater. This ninth episode of the playlist "Powers & Principalities / Applied Demonology" treats the Vatican not as a doctrinal curiosity but as a political actor with a thousand-year history, a distinct spirit and a recognisable strategy. The central thesis is that the papacy's claim to universal jurisdiction was built on forgeries and on a fusion of spiritual and temporal power, and that this fusion, rather than preserving the Church, secularised the state, prepared the ground for the Reformation and modernity, and left Rome needing to compete as one power among others. That competition, they argue, explains Vatican II, the alliance with American intelligence and the Church's present attempt to buy a seat at the table of the emerging world order.
 
