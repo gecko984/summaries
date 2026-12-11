@@ -26,6 +26,12 @@ Zachary Porcu's series on epistemology, secularism and technology (Ancient Faith
 - Part 3 — The Gods of the Shadows
 - Part 4 — The Dark Logos
 
+**Techno-Paganism (4 parts)**
+- Part 1 — A.I. and the New Age
+- Part 2 — Mythology of the Enlightenment
+- Part 3 — The Science of Idol-Making
+- Part 4 — New Religions, Same Gods
+
 ## Pavel Shchelin
 
 Interviews with Jay Dyer on power, institutions and the machinery underneath politics.
